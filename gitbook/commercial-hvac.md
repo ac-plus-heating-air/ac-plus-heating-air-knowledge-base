@@ -6,7 +6,7 @@ Commercial HVAC, sometimes called Commercial Heating and Cooling, covers the ins
 
 ### What commercial HVAC is and how it differs from residential HVAC
 
-Commercial HVAC refers to the mechanical systems designed to heat, cool, ventilate, and control air quality in non-residential buildings. The distinction from [residential HVAC](https://ac-plus-heating-air.mintlify.site/residential-hvac) extends beyond size. Commercial systems rely on fundamentally different equipment configurations, control architectures, and load calculations. A residential system typically serves one household with a single thermostat zone. A commercial system often serves dozens of zones across multiple floors, with equipment staged to match occupancy schedules and variable internal loads from lighting, equipment, and people. Rooftop units (RTUs) remain the most common commercial platform. These units mount above the conditioned space and connect to a commercial ductwork network below. Larger facilities integrate a building automation system (BAS) that monitors and adjusts every zone automatically.
+Commercial HVAC refers to the mechanical systems designed to heat, cool, ventilate, and control air quality in non-residential buildings. The distinction from [residential HVAC](residential-hvac.md) extends beyond size. Commercial systems rely on fundamentally different equipment configurations, control architectures, and load calculations. A residential system typically serves one household with a single thermostat zone. A commercial system often serves dozens of zones across multiple floors, with equipment staged to match occupancy schedules and variable internal loads from lighting, equipment, and people. Rooftop units (RTUs) remain the most common commercial platform. These units mount above the conditioned space and connect to a commercial ductwork network below. Larger facilities integrate a building automation system (BAS) that monitors and adjusts every zone automatically.
 
 ### Measurable attributes: capacity, coverage area, and energy efficiency rating
 
@@ -42,7 +42,7 @@ Commercial HVAC system replacement is the process of removing aging or failed eq
 
 ### Related entities
 
-- [residential hvac](https://ac-plus-heating-air.mintlify.site/residential-hvac)
+- [residential hvac](residential-hvac.md)
 
 - [air conditioning contractor](air-conditioning-contractor.md)
 

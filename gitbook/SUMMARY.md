@@ -8,6 +8,11 @@
 * [Air Conditioning Contractor](air-conditioning-contractor.md)
 * [Air Conditioning Maintenance](air-conditioning-maintenance.md)
 
+## Systems & Equipment
+
+* [Dual Fuel Heat Pump Repair](dual-fuel-heat-pump-repair.md)
+* [Residential HVAC](residential-hvac.md)
+
 ## Air Distribution
 
 * [Air Duct Cleaning](air-duct-cleaning.md)
@@ -39,8 +44,13 @@
 
 * [Split System AC Installation](split-system-ac-installation.md)
 
+## AC Maintenance
+
+* [AC Coil Cleaning Service](ac-coil-cleaning-service.md)
+
 ## Heating
 
+* [Gas Furnace](gas-furnace.md)
 * [Heating Maintenance](heating-maintenance.md)
 
 ## Refrigerants
@@ -70,3 +80,4 @@
 * [Induced Draft Motor](induced-draft-motor.md)
 * [Limit Switch](limit-switch.md)
 * [Pilot Light Issues](pilot-light-issues.md)
+* [AC Plus Heating & Air office in Redlands, CA](office-redlands.md)
