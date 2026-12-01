@@ -22,7 +22,7 @@ Local building codes for AC create the greatest number of compliance problems at
 
 ### Where local building codes apply across HVAC system types
 
-Local building codes apply to every HVAC system type permitted in Victorville. Permit requirements typically cover packaged rooftop units on light commercial buildings, ductless mini split installations in additions and converted garages, furnace replacements involving new venting or gas line work, and any duct cleaning or modification project that alters the system's static pressure profile. The jurisdictional scope covers both new construction and existing structures undergoing renovation. A homeowner adding a room or converting an attic triggers the same building regulations as a ground-up build. [California Building Energy Efficiency Standards](https://ac-plus-heating-air.mintlify.site/california-building-energy-efficiency-standards) form the baseline for these local rules.
+Local building codes apply to every HVAC system type permitted in Victorville. Permit requirements typically cover packaged rooftop units on light commercial buildings, ductless mini split installations in additions and converted garages, furnace replacements involving new venting or gas line work, and any duct cleaning or modification project that alters the system's static pressure profile. The jurisdictional scope covers both new construction and existing structures undergoing renovation. A homeowner adding a room or converting an attic triggers the same building regulations as a ground-up build. [California Building Energy Efficiency Standards](california-building-energy-efficiency-standards.md) form the baseline for these local rules.
 
 ### Related entities
 

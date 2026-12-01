@@ -19,6 +19,7 @@
 
 ## Efficiency & Sizing
 
+* [California Building Energy Efficiency Standards](california-building-energy-efficiency-standards.md)
 * [SEER Rating](seer-rating.md)
 
 ## Diagnostics & Repairs
@@ -29,6 +30,7 @@
 * [Uneven Home Cooling](uneven-home-cooling.md)
 * [Refrigerant Handling Regulations](refrigerant-handling-regulations.md)
 * [Utility Rebates for AC Replacement](utility-rebates-for-ac-replacement.md)
+* [Furnace Air Filter Replacement](furnace-air-filter-replacement.md)
 * [Frozen Evaporator Coil](frozen-evaporator-coil.md)
 
 ## Standards & Certifications
@@ -50,6 +52,7 @@
 
 ## Heating
 
+* [Hydronic Heating System](hydronic-heating-system.md)
 * [Gas Furnace](gas-furnace.md)
 * [Heating Maintenance](heating-maintenance.md)
 
@@ -69,6 +72,7 @@
 
 * [Inefficient Cooling](inefficient-cooling.md)
 * [Noise Level Considerations](noise-level-considerations.md)
+* [HVAC Safety Standards](hvac-safety-standards.md)
 * [Utility Rebate Programs](utility-rebate-programs.md)
 * [HERS Rating](hers-rating.md)
 * [Package Unit Repair](package-unit-repair.md)
