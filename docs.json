@@ -35,6 +35,8 @@
           "cslb-hvac-contractor-license",
           "central-air-conditioner-replacement",
           "10-year-compressor-warranty",
+          "dual-fuel-heat-pump-repair",
+          "blower-not-turning-off",
           "cslb-contractor-license",
           "hvac-contractor",
           "residential-hvac",
@@ -106,6 +108,7 @@
           "uneven-home-cooling",
           "refrigerant-handling-regulations",
           "utility-rebates-for-ac-replacement",
+          "furnace-air-filter-replacement",
           "frozen-evaporator-coil",
           "r-22-refrigerant"
         ]
@@ -163,8 +166,14 @@
       {
         "group": "Heating",
         "pages": [
+          "furnace",
+          "heat-exchanger",
+          "hydronic-heating-system",
+          "radiant-floor-heating-system",
           "uneven-heating",
           "strange-noises-from-furnace",
+          "high-heating-bills",
+          "high-utility-bills-heating",
           "ac-plus-heating-air",
           "heating-repair",
           "heating-maintenance",
@@ -177,6 +186,7 @@
       {
         "group": "Emergency Service",
         "pages": [
+          "emergency-heater-repair",
           "24-hour-emergency-hvac-service"
         ]
       },
@@ -250,14 +260,28 @@
           "no-ac-cooling",
           "ac-system-beyond-repair",
           "properly-sized-ac-system",
+          "boiler-repair",
           "gas-valve",
+          "induced-draft-motor",
+          "pressure-switch",
           "limit-switch",
+          "flame-sensor",
+          "igniter",
+          "ignition-system",
+          "burner-assembly",
           "circulator-pump",
           "reversing-valve",
           "vented-combustion-appliances",
+          "venting-system",
+          "zone-control-system",
           "hvac-control-systems",
+          "thermal-energy-storage",
+          "no-heat",
           "insufficient-heat",
+          "frequent-heater-cycling",
           "pilot-light-issues",
+          "carbon-monoxide-detection",
+          "california-building-standards-code",
           "office-victorville",
           "office-rancho-cucamonga",
           "office-redlands",
@@ -265,6 +289,12 @@
           "packaged-hvac-unit",
           "hspf-rating",
           "energy-star-rating"
+        ]
+      },
+      {
+        "group": "About",
+        "pages": [
+          "about-this-guide"
         ]
       },
       {
@@ -287,12 +317,6 @@
         "group": "Plans & Tune-Ups",
         "pages": [
           "commercial-hvac"
-        ]
-      },
-      {
-        "group": "About",
-        "pages": [
-          "about-this-guide"
         ]
       }
     ]
