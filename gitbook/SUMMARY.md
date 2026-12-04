@@ -20,6 +20,7 @@
 ## Efficiency & Sizing
 
 * [California Building Energy Efficiency Standards](california-building-energy-efficiency-standards.md)
+* [Manual J Load Calculation](manual-j-load-calculation.md)
 * [SEER Rating](seer-rating.md)
 
 ## Diagnostics & Repairs
@@ -52,6 +53,7 @@
 
 ## Heating
 
+* [Heat Exchanger](heat-exchanger.md)
 * [Hydronic Heating System](hydronic-heating-system.md)
 * [Gas Furnace](gas-furnace.md)
 * [Heating Maintenance](heating-maintenance.md)
@@ -72,6 +74,7 @@
 
 * [Inefficient Cooling](inefficient-cooling.md)
 * [Noise Level Considerations](noise-level-considerations.md)
+* [Installation Safety Measures](installation-safety-measures.md)
 * [HVAC Safety Standards](hvac-safety-standards.md)
 * [Utility Rebate Programs](utility-rebate-programs.md)
 * [HERS Rating](hers-rating.md)

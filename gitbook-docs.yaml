@@ -1,10 +1,10 @@
 $schema: https://api.gitbook.com/gitbook-docs.yaml
 site:
-  title: "AC Plus Heating & Air Knowledge Base"
+  title: "Victorville Air Conditioning Knowledge Base"
   structure:
     - type: space
       key: knowledge-base
-      title: "AC Plus Heating & Air Knowledge Base"
+      title: "Victorville Air Conditioning Knowledge Base"
       path: knowledge-base
       default: true
       content:
