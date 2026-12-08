@@ -38,6 +38,7 @@
           "dual-fuel-heat-pump-repair",
           "blower-not-turning-off",
           "cslb-contractor-license",
+          "blower-belt-issue",
           "hvac-contractor",
           "residential-hvac",
           "central-air-conditioning-system",
@@ -159,6 +160,7 @@
           "hvac-labor-warranty",
           "static-pressure-testing",
           "manufacturer-equipment-warranty",
+          "component-calibration",
           "hvac-tune-up",
           "hvac-maintenance-plan"
         ]
@@ -282,6 +284,9 @@
           "pilot-light-issues",
           "carbon-monoxide-detection",
           "california-building-standards-code",
+          "combustion-chamber",
+          "gas-line-safety-standards",
+          "yellow-pilot-flame",
           "office-victorville",
           "office-rancho-cucamonga",
           "office-redlands",
