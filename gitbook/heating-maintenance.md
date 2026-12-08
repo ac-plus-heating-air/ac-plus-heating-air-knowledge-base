@@ -38,7 +38,7 @@ A heating maintenance plan offered by a contractor converts that schedule into a
 
 Heating maintenance forms one element within a whole-home HVAC preventive maintenance strategy. The heating system shares the air handler, ductwork, and thermostat with the cooling system, so a problem found during a furnace tune-up frequently indicates a condition that affects summer cooling performance.
 
-Service on the heating system therefore includes documentation of shared component condition and identification of items that require attention prior to the cooling season. Combining heating maintenance with [air conditioning repair](https://ac-plus-heating-air.mintlify.site/air-conditioning-repair) or a cooling tune-up during one visit can reduce time because shared components receive a single check and duplicate diagnostic visits become unnecessary. Overnight heating failures leave a household without heat, and contractor availability plus response speed for overnight heating calls can differ.
+Service on the heating system therefore includes documentation of shared component condition and identification of items that require attention prior to the cooling season. Combining heating maintenance with [air conditioning repair](air-conditioning-repair.md) or a cooling tune-up during one visit can reduce time because shared components receive a single check and duplicate diagnostic visits become unnecessary. Overnight heating failures leave a household without heat, and contractor availability plus response speed for overnight heating calls can differ.
 
 ### Common signs a heating system needs service
 
@@ -72,7 +72,7 @@ Homes constructed during the 1980s and 1990s form a large share of Victorville's
 
 - [hvac contractor](https://ac-plus-heating-air.mintlify.site/hvac-contractor)
 
-- [air conditioning repair](https://ac-plus-heating-air.mintlify.site/air-conditioning-repair)
+- [air conditioning repair](air-conditioning-repair.md)
 
 - [emergency air conditioning repair](https://ac-plus-heating-air.mintlify.site/emergency-air-conditioning-repair)
 

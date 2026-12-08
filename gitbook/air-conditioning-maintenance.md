@@ -6,7 +6,7 @@ Air conditioning maintenance consists of scheduled inspection and upkeep of AC c
 
 ### What air conditioning maintenance is
 
-Air conditioning maintenance forms one part of HVAC maintenance, the scheduled service that keeps heating, cooling, and ventilation equipment running at spec. A technician inspects, cleans, and adjusts the system instead of waiting for a breakdown. This approach separates maintenance from [air conditioning repair](https://ac-plus-heating-air.mintlify.site/air-conditioning-repair), which corrects a fault after cooling has already been disrupted. Air conditioner servicing is preventive by definition. The objective remains to identify small problems before they turn into expensive failures.
+Air conditioning maintenance forms one part of HVAC maintenance, the scheduled service that keeps heating, cooling, and ventilation equipment running at spec. A technician inspects, cleans, and adjusts the system instead of waiting for a breakdown. This approach separates maintenance from [air conditioning repair](air-conditioning-repair.md), which corrects a fault after cooling has already been disrupted. Air conditioner servicing is preventive by definition. The objective remains to identify small problems before they turn into expensive failures.
 
 ### Annual air conditioning maintenance checklist and service intervals
 
@@ -46,7 +46,7 @@ Air conditioning maintenance applies to any residential or light-commercial spli
 
 - [hvac contractor](https://ac-plus-heating-air.mintlify.site/hvac-contractor)
 
-- [air conditioning repair](https://ac-plus-heating-air.mintlify.site/air-conditioning-repair)
+- [air conditioning repair](air-conditioning-repair.md)
 
 - [emergency air conditioning repair](https://ac-plus-heating-air.mintlify.site/emergency-air-conditioning-repair)
 

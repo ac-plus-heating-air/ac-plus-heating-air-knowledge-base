@@ -7,9 +7,11 @@
 
 * [Air Conditioning Contractor](air-conditioning-contractor.md)
 * [Air Conditioning Maintenance](air-conditioning-maintenance.md)
+* [Air Conditioning Repair](air-conditioning-repair.md)
 
 ## Systems & Equipment
 
+* [Failed Compressor](failed-compressor.md)
 * [Dual Fuel Heat Pump Repair](dual-fuel-heat-pump-repair.md)
 * [Residential HVAC](residential-hvac.md)
 
@@ -62,6 +64,10 @@
 
 * [R-22 Phase-Out](r-22-phase-out.md)
 
+## Service Area
+
+* [High Desert Climate](high-desert-climate.md)
+
 ## Plans & Tune-Ups
 
 * [Commercial HVAC](commercial-hvac.md)
@@ -85,6 +91,7 @@
 * [Single Stage Air Conditioner](single-stage-air-conditioner.md)
 * [Gas Valve](gas-valve.md)
 * [Induced Draft Motor](induced-draft-motor.md)
+* [Pressure Switch](pressure-switch.md)
 * [Limit Switch](limit-switch.md)
 * [Pilot Light Issues](pilot-light-issues.md)
 * [AC Plus Heating & Air office in Redlands, CA](office-redlands.md)
