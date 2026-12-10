@@ -29,6 +29,7 @@
 
 * [Electrical Disconnect Switch](electrical-disconnect-switch.md)
 * [R-32 Refrigerant](r-32-refrigerant.md)
+* [Matched System Replacement](matched-system-replacement.md)
 * [AC Evaporator Coil Leak](ac-evaporator-coil-leak.md)
 * [Uneven Home Cooling](uneven-home-cooling.md)
 * [Refrigerant Handling Regulations](refrigerant-handling-regulations.md)
@@ -43,6 +44,7 @@
 ## AC Repair
 
 * [AC Repair Service Warranty](ac-repair-service-warranty.md)
+* [Capacitor](capacitor.md)
 * [Short Cycling](short-cycling.md)
 
 ## AC Installation
