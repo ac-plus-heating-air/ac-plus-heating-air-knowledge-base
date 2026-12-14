@@ -54,11 +54,13 @@
 ## AC Maintenance
 
 * [AC Coil Cleaning Service](ac-coil-cleaning-service.md)
+* [HVAC Labor Warranty](hvac-labor-warranty.md)
 
 ## Heating
 
 * [Heat Exchanger](heat-exchanger.md)
 * [Hydronic Heating System](hydronic-heating-system.md)
+* [AC Plus Heating & Air](ac-plus-heating-air.md)
 * [Gas Furnace](gas-furnace.md)
 * [Heating Maintenance](heating-maintenance.md)
 
@@ -96,4 +98,6 @@
 * [Pressure Switch](pressure-switch.md)
 * [Limit Switch](limit-switch.md)
 * [Pilot Light Issues](pilot-light-issues.md)
+* [California Building Standards Code](california-building-standards-code.md)
+* [Gas Line Safety Standards](gas-line-safety-standards.md)
 * [AC Plus Heating & Air office in Redlands, CA](office-redlands.md)

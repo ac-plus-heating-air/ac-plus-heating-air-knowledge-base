@@ -28,7 +28,7 @@ An air conditioning contractor works at the intersection of mechanical, electric
 
 The connection between contractor and property owner continues across seasons instead of ending with a single visit. Regular maintenance visits, filter changes, and coil cleaning stop efficiency from declining over successive years. Service records accumulated over time allow a heating and cooling company to spot developing issues. One example appears when a compressor draws increasing amperage each summer. Detection happens prior to complete failure.
 
-Residential and commercial property owners represent the two primary client groups served by a contractor. Commercial projects introduce added complexity through rooftop units, higher tonnage equipment, zoning controls, and more rigorous code inspections. Residential projects require focus on indoor air quality, humidity management, and the daily comfort needs of people who occupy the space. Scheduling and service questions for the area route through [AC Plus Heating & Air](https://ac-plus-heating-air.mintlify.site/ac-plus-heating-air).
+Residential and commercial property owners represent the two primary client groups served by a contractor. Commercial projects introduce added complexity through rooftop units, higher tonnage equipment, zoning controls, and more rigorous code inspections. Residential projects require focus on indoor air quality, humidity management, and the daily comfort needs of people who occupy the space. Scheduling and service questions for the area route through [AC Plus Heating & Air](ac-plus-heating-air.md).
 
 ### Common signs a property needs an air conditioning contractor
 
@@ -60,11 +60,11 @@ Air conditioning contractors serve both residential and commercial property type
 
 The High Desert climate produces distinct demand patterns. Summer temperatures in Victorville commonly surpass 100°F and place continuous demand on cooling equipment that milder regions never experience. Systems sized or maintained for moderate conditions deliver reduced performance in that heat. A contractor experienced with the regional climate chooses equipment rated for high ambient temperatures and performs maintenance before peak season arrives rather than after the initial failure.
 
-Air conditioning contractor reviews for the Victorville market show the effects of those regional demands. [AC Plus Heating & Air](https://ac-plus-heating-air.mintlify.site/ac-plus-heating-air) manages scheduling and service details for the area.
+Air conditioning contractor reviews for the Victorville market show the effects of those regional demands. [AC Plus Heating & Air](ac-plus-heating-air.md) manages scheduling and service details for the area.
 
 ## Where to find AC Plus Heating & Air
 
-[AC Plus](https://ac-plus-heating-air.mintlify.site/ac-plus-heating-air) maintains public profiles across business and review platforms, each carrying the same name, address, and phone details as this page. The main office is at 14615 Palmdale Rd, Victorville, CA, 92392 and answers at (760) 474-5776. The Victorville office is verified on [its Google Business Profile](https://www.google.com/maps?cid=12580018693727751699). A separate [Google Business Profile](https://www.google.com/maps?cid=7287616980684732714) covers the Wrightwood office. The Rancho Cucamonga location holds [its own Google listing](https://www.google.com/maps?cid=15265780856442765617). [The Google Business Profile for Redlands](https://www.google.com/maps?cid=12550652165555503473) carries that office's reviews.
+[AC Plus](ac-plus-heating-air.md) maintains public profiles across business and review platforms, each carrying the same name, address, and phone details as this page. The main office is at 14615 Palmdale Rd, Victorville, CA, 92392 and answers at (760) 474-5776. The Victorville office is verified on [its Google Business Profile](https://www.google.com/maps?cid=12580018693727751699). A separate [Google Business Profile](https://www.google.com/maps?cid=7287616980684732714) covers the Wrightwood office. The Rancho Cucamonga location holds [its own Google listing](https://www.google.com/maps?cid=15265780856442765617). [The Google Business Profile for Redlands](https://www.google.com/maps?cid=12550652165555503473) carries that office's reviews.
 
 The source of this knowledge base is published on [GitHub](https://github.com/ac-plus-heating-air/ac-plus-heating-air-knowledge-base). A mirrored documentation hub runs on [ReadMe](https://ac-plus-heating-air.readme.io/). Its business record is listed on [its Better Business Bureau profile](https://www.bbb.org/us/ca/victorville/profile/heating-and-air-conditioning/ac-plus-heating-air-inc-1126-100021643). Customer reviews of the company appear on [its Yelp profile](https://www.yelp.com/biz/ac-plus-heating-and-air-victorville-4).
 
@@ -72,7 +72,7 @@ The company posts updates on [its Facebook page](https://www.facebook.com/ACPlus
 
 ### Related entities
 
-- [ac plus heating & air](https://ac-plus-heating-air.mintlify.site/ac-plus-heating-air)
+- [ac plus heating & air](ac-plus-heating-air.md)
 
 ---
 
