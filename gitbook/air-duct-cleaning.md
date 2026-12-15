@@ -14,7 +14,7 @@ HVAC duct cleaning stands in direct contrast to unserviced ductwork in which deb
 
 Standard residential duct cleaning usually requires 2 to 5 hours. The precise duration varies with duct count, system age, and contamination level. Most HVAC professionals advise duct cleaning every 3 to 5 years under ordinary conditions. Victorville households located near unpaved roads or active construction sites commonly need service closer to the 3-year mark since airborne particulate loads exceed those in areas with fully paved infrastructure. Duration and frequency supply the clearest benchmarks. These two numbers let homeowners arrange service according to their schedule and budget.
 
-For an expanded picture of how duct cleaning fits inside a complete maintenance schedule, the [HVAC tune-up](https://ac-plus-heating-air.mintlify.site/hvac-tune-up) page presents the complementary tasks that keep the mechanical components aligned with clean ductwork.
+For an expanded picture of how duct cleaning fits inside a complete maintenance schedule, the [HVAC tune-up](hvac-tune-up.md) page presents the complementary tasks that keep the mechanical components aligned with clean ductwork.
 
 ### How air duct cleaning relates to [indoor air quality](https://ac-plus-heating-air.mintlify.site/indoor-air-quality)
 
@@ -54,7 +54,7 @@ Duct cleaning is often preceded by a look at accessible ductwork, which can help
 
 - [air conditioning contractor](air-conditioning-contractor.md)
 
-- [hvac tune-up](https://ac-plus-heating-air.mintlify.site/hvac-tune-up)
+- [hvac tune-up](hvac-tune-up.md)
 
 - [hvac maintenance plan](https://ac-plus-heating-air.mintlify.site/hvac-maintenance-plan)
 
