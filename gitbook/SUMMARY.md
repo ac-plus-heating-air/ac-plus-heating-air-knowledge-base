@@ -30,6 +30,7 @@
 * [Electrical Disconnect Switch](electrical-disconnect-switch.md)
 * [R-32 Refrigerant](r-32-refrigerant.md)
 * [Matched System Replacement](matched-system-replacement.md)
+* [Split System Air Conditioner Replacement](split-system-air-conditioner-replacement.md)
 * [AC Evaporator Coil Leak](ac-evaporator-coil-leak.md)
 * [Uneven Home Cooling](uneven-home-cooling.md)
 * [Refrigerant Handling Regulations](refrigerant-handling-regulations.md)
@@ -81,9 +82,11 @@
 ## Reviews
 
 * [AC Plus Heating & Air Redlands customer reviews](ac-plus-heating-air-redlands-reviews.md)
+* [AC Plus Heating & Air Wrightwood customer reviews](ac-plus-heating-air-wrightwood-reviews.md)
 
 ## More Topics
 
+* [Air Conditioning System Sizing](air-conditioning-system-sizing.md)
 * [Air Distribution System](air-distribution-system.md)
 * [Inefficient Cooling](inefficient-cooling.md)
 * [High Utility Bills](high-utility-bills.md)
@@ -95,6 +98,7 @@
 * [Package Unit Repair](package-unit-repair.md)
 * [AC Circuit Board Failure](ac-circuit-board-failure.md)
 * [AC Filter](ac-filter.md)
+* [AC Leaking Water](ac-leaking-water.md)
 * [AC Freezing Up](ac-freezing-up.md)
 * [Single Stage Air Conditioner](single-stage-air-conditioner.md)
 * [Gas Valve](gas-valve.md)
