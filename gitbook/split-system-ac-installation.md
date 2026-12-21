@@ -10,7 +10,7 @@ Split system AC installation separates the cooling system into two physically di
 
 ### Split system AC installation process
 
-The split system AC installation process follows five main steps: site assessment, indoor unit mounting, outdoor unit placement, refrigerant line connection and system commissioning. During the site assessment, a technician determines the correct cooling capacity in BTU/hr for the space and selects the number of indoor units needed for the zone layout. The indoor unit is then secured to a wall bracket at the correct height. The outdoor condenser is placed on a level concrete pad or wall bracket with adequate clearance on all sides. Refrigerant lines run through a 65mm to 75mm core hole in the wall, with line sets reaching up to 30 metres per run depending on the system. Electrical wiring connects both units to a dedicated 240V circuit before the system is pressure-tested, vacuumed and charged with refrigerant. For installations covering more than one room, a [multi-zone mini-split installation](https://ac-plus-heating-air.mintlify.site/multi-zone-mini-split-installation) connects multiple indoor units to a single outdoor condenser.
+The split system AC installation process follows five main steps: site assessment, indoor unit mounting, outdoor unit placement, refrigerant line connection and system commissioning. During the site assessment, a technician determines the correct cooling capacity in BTU/hr for the space and selects the number of indoor units needed for the zone layout. The indoor unit is then secured to a wall bracket at the correct height. The outdoor condenser is placed on a level concrete pad or wall bracket with adequate clearance on all sides. Refrigerant lines run through a 65mm to 75mm core hole in the wall, with line sets reaching up to 30 metres per run depending on the system. Electrical wiring connects both units to a dedicated 240V circuit before the system is pressure-tested, vacuumed and charged with refrigerant. For installations covering more than one room, a [multi-zone mini-split installation](multi-zone-mini-split-installation.md) connects multiple indoor units to a single outdoor condenser.
 
 ### Measurable attributes of a split system
 
@@ -46,7 +46,7 @@ Split system AC installation problems most often appear during commissioning or 
 
 - [air conditioning contractor](air-conditioning-contractor.md)
 
-- [multi-zone mini-split installation](https://ac-plus-heating-air.mintlify.site/multi-zone-mini-split-installation)
+- [multi-zone mini-split installation](multi-zone-mini-split-installation.md)
 
 - [packaged ac unit installation](https://ac-plus-heating-air.mintlify.site/packaged-ac-unit-installation)
 

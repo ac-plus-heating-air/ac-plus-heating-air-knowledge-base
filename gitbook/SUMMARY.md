@@ -17,6 +17,7 @@
 
 ## Air Distribution
 
+* [Low AC Airflow](low-ac-airflow.md)
 * [Air Duct Cleaning](air-duct-cleaning.md)
 
 ## Efficiency & Sizing
@@ -56,6 +57,7 @@
 
 * [AC Coil Cleaning Service](ac-coil-cleaning-service.md)
 * [HVAC Labor Warranty](hvac-labor-warranty.md)
+* [Static Pressure Testing](static-pressure-testing.md)
 * [Component Calibration](component-calibration.md)
 * [HVAC Tune-Up](hvac-tune-up.md)
 
@@ -86,6 +88,7 @@
 
 ## More Topics
 
+* [Multi-Zone Mini-Split Installation](multi-zone-mini-split-installation.md)
 * [Air Conditioning System Sizing](air-conditioning-system-sizing.md)
 * [Air Distribution System](air-distribution-system.md)
 * [Inefficient Cooling](inefficient-cooling.md)
