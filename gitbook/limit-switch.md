@@ -4,7 +4,7 @@
 
 A limit switch, called a Temperature Limit Switch, functions as a temperature-activated safety device. It cuts power to a furnace burner once the heat exchanger reaches a dangerously high temperature. This action protects the system from overheating, cracked heat exchangers, fire risk and carbon monoxide exposure. [AC Plus Heating & Air](https://maps.app.goo.gl/w4EetKXNxRUaiJeu6) is a California licensed HVAC contractor, CSLB License #805216.
 
-[CSLB HVAC contractor license](https://ac-plus-heating-air.mintlify.site/cslb-hvac-contractor-license) #805216 is the California contractor license held by [AC Plus Heating & Air](https://share.google/UT5XEGdnDjGGnYvRi), which serves the Inland Empire and High Desert regions of Southern California.
+[CSLB HVAC contractor license](cslb-hvac-contractor-license.md) #805216 is the California contractor license held by [AC Plus Heating & Air](https://share.google/UT5XEGdnDjGGnYvRi), which serves the Inland Empire and High Desert regions of Southern California.
 
 ### Parts that make up a limit switch
 

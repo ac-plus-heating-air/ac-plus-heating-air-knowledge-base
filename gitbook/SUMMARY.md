@@ -6,13 +6,16 @@
 ## Core Services
 
 * [Air Conditioning Contractor](air-conditioning-contractor.md)
+* [Air Conditioning Installation](air-conditioning-installation.md)
 * [Air Conditioning Maintenance](air-conditioning-maintenance.md)
 * [Air Conditioning Repair](air-conditioning-repair.md)
 
 ## Systems & Equipment
 
 * [Failed Compressor](failed-compressor.md)
+* [CSLB HVAC Contractor License](cslb-hvac-contractor-license.md)
 * [Dual Fuel Heat Pump Repair](dual-fuel-heat-pump-repair.md)
+* [CSLB Contractor License](cslb-contractor-license.md)
 * [Residential HVAC](residential-hvac.md)
 
 ## Air Distribution
@@ -104,6 +107,7 @@
 * [AC Leaking Water](ac-leaking-water.md)
 * [AC Freezing Up](ac-freezing-up.md)
 * [Single Stage Air Conditioner](single-stage-air-conditioner.md)
+* [AC System Beyond Repair](ac-system-beyond-repair.md)
 * [Gas Valve](gas-valve.md)
 * [Induced Draft Motor](induced-draft-motor.md)
 * [Pressure Switch](pressure-switch.md)
