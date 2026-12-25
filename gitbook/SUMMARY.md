@@ -9,6 +9,7 @@
 * [Air Conditioning Installation](air-conditioning-installation.md)
 * [Air Conditioning Maintenance](air-conditioning-maintenance.md)
 * [Air Conditioning Repair](air-conditioning-repair.md)
+* [Air Conditioning Replacement](air-conditioning-replacement.md)
 
 ## Systems & Equipment
 
@@ -55,9 +56,11 @@
 ## AC Installation
 
 * [Split System AC Installation](split-system-ac-installation.md)
+* [System Commissioning](system-commissioning.md)
 
 ## AC Maintenance
 
+* [Manufacturer Warranty Registration](manufacturer-warranty-registration.md)
 * [AC Coil Cleaning Service](ac-coil-cleaning-service.md)
 * [HVAC Labor Warranty](hvac-labor-warranty.md)
 * [Static Pressure Testing](static-pressure-testing.md)

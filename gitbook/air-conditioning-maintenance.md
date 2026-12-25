@@ -24,7 +24,7 @@ Air conditioning maintenance follows a service interval of once or twice per yea
 
 ### How air conditioning maintenance relates to the broader system
 
-Air conditioning maintenance belongs to the preventive HVAC service category and connects directly to the long-term condition of the entire cooling system. Regular air conditioner servicing extends equipment life by reducing the cumulative stress that undetected faults place on compressors, motors, and coils. A system that misses several annual visits accumulates wear faster and reaches the point of [air conditioning replacement](https://ac-plus-heating-air.mintlify.site/air-conditioning-replacement) sooner than one that receives consistent care. Maintenance forms part of the work performed by an [HVAC contractor](https://ac-plus-heating-air.mintlify.site/hvac-contractor) who manages both heating and cooling equipment. The same inspection discipline applies across the full system.
+Air conditioning maintenance belongs to the preventive HVAC service category and connects directly to the long-term condition of the entire cooling system. Regular air conditioner servicing extends equipment life by reducing the cumulative stress that undetected faults place on compressors, motors, and coils. A system that misses several annual visits accumulates wear faster and reaches the point of [air conditioning replacement](air-conditioning-replacement.md) sooner than one that receives consistent care. Maintenance forms part of the work performed by an [HVAC contractor](https://ac-plus-heating-air.mintlify.site/hvac-contractor) who manages both heating and cooling equipment. The same inspection discipline applies across the full system.
 
 ### Signs of AC system neglect and what it costs the system
 
@@ -40,7 +40,7 @@ Air conditioning maintenance applies to any residential or light-commercial spli
 
 ### Related entities
 
-- [air conditioning replacement](https://ac-plus-heating-air.mintlify.site/air-conditioning-replacement)
+- [air conditioning replacement](air-conditioning-replacement.md)
 
 - [air conditioning contractor](air-conditioning-contractor.md)
 
