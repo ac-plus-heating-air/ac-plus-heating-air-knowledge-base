@@ -72,6 +72,7 @@
 * [Heat Exchanger](heat-exchanger.md)
 * [Hydronic Heating System](hydronic-heating-system.md)
 * [AC Plus Heating & Air](ac-plus-heating-air.md)
+* [Electric Furnace](electric-furnace.md)
 * [Gas Furnace](gas-furnace.md)
 * [Heating Maintenance](heating-maintenance.md)
 
@@ -99,6 +100,7 @@
 * [Air Distribution System](air-distribution-system.md)
 * [Inefficient Cooling](inefficient-cooling.md)
 * [High Utility Bills](high-utility-bills.md)
+* [Obsolete AC System](obsolete-ac-system.md)
 * [Noise Level Considerations](noise-level-considerations.md)
 * [Installation Safety Measures](installation-safety-measures.md)
 * [HVAC Safety Standards](hvac-safety-standards.md)
@@ -117,5 +119,6 @@
 * [Limit Switch](limit-switch.md)
 * [Pilot Light Issues](pilot-light-issues.md)
 * [California Building Standards Code](california-building-standards-code.md)
+* [Combustion Chamber](combustion-chamber.md)
 * [Gas Line Safety Standards](gas-line-safety-standards.md)
 * [AC Plus Heating & Air office in Redlands, CA](office-redlands.md)
