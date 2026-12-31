@@ -14,7 +14,7 @@ Repair duration for a residential AC system ranges from 1 to 8 hours depending o
 
 ### How air conditioning repair relates to the broader HVAC system
 
-Air conditioning repair forms one category inside HVAC repair, which covers heating and ventilation faults. A cooling system shares components with the heating side of a split system, including the air handler, blower motor, and ductwork, so a fault in one area can affect the other. [Furnace repair](https://ac-plus-heating-air.mintlify.site/furnace-repair) is a related service that addresses the heating half of the same forced-air system. Duct leaks reduce both cooling and heating efficiency and may surface during an AC repair call.
+Air conditioning repair forms one category inside HVAC repair, which covers heating and ventilation faults. A cooling system shares components with the heating side of a split system, including the air handler, blower motor, and ductwork, so a fault in one area can affect the other. [Furnace repair](furnace-repair.md) is a related service that addresses the heating half of the same forced-air system. Duct leaks reduce both cooling and heating efficiency and may surface during an AC repair call.
 
 ### Common problems that require air conditioning repair
 
@@ -56,7 +56,7 @@ Skipping the performance test during a repair is a common shortcut in the trade 
 
 - [air conditioning contractor](air-conditioning-contractor.md)
 
-- [furnace repair](https://ac-plus-heating-air.mintlify.site/furnace-repair)
+- [furnace repair](furnace-repair.md)
 
 ---
 

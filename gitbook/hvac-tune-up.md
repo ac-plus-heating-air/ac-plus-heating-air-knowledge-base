@@ -60,7 +60,7 @@ An HVAC system checkup becomes necessary when the equipment exhibits any of the 
 
 - **Ice on the unit:** Ice forming on the indoor coil or refrigerant lines means the system is not absorbing heat properly and needs immediate attention.
 
-These symptoms grow more serious when ignored. A refrigerant charge problem can progress to compressor burnout, at which point [furnace repair](https://ac-plus-heating-air.mintlify.site/furnace-repair) or complete system replacement may become the only available choices. A tune-up catches the issue during the maintenance stage, before it reaches emergency status.
+These symptoms grow more serious when ignored. A refrigerant charge problem can progress to compressor burnout, at which point [furnace repair](furnace-repair.md) or complete system replacement may become the only available choices. A tune-up catches the issue during the maintenance stage, before it reaches emergency status.
 
 ### HVAC tune-up vs. HVAC emergency repair and system replacement
 
@@ -68,7 +68,7 @@ An HVAC tune-up differs from emergency repair. Recognition of that difference he
 
 ### Related entities
 
-- [furnace repair](https://ac-plus-heating-air.mintlify.site/furnace-repair)
+- [furnace repair](furnace-repair.md)
 
 - [air conditioning contractor](air-conditioning-contractor.md)
 

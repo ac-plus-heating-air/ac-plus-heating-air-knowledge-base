@@ -49,6 +49,7 @@
 
 ## AC Repair
 
+* [Contactor Failure](contactor-failure.md)
 * [AC Repair Service Warranty](ac-repair-service-warranty.md)
 * [Capacitor](capacitor.md)
 * [Short Cycling](short-cycling.md)
@@ -73,6 +74,7 @@
 * [Hydronic Heating System](hydronic-heating-system.md)
 * [AC Plus Heating & Air](ac-plus-heating-air.md)
 * [Electric Furnace](electric-furnace.md)
+* [Furnace Repair](furnace-repair.md)
 * [Gas Furnace](gas-furnace.md)
 * [Heating Maintenance](heating-maintenance.md)
 
@@ -121,4 +123,5 @@
 * [California Building Standards Code](california-building-standards-code.md)
 * [Combustion Chamber](combustion-chamber.md)
 * [Gas Line Safety Standards](gas-line-safety-standards.md)
+* [Frequent Cycling](frequent-cycling.md)
 * [AC Plus Heating & Air office in Redlands, CA](office-redlands.md)
